@@ -1,0 +1,39 @@
+{
+  "name": "github-calendar",
+  "version": "1.0.0",
+  "description": "Use GitHub Projects as your personal calendar (because you hate Microsoft Calendar but still want to give your data to Microsoft)",
+  "main": "dist/index.js",
+  "bin": {
+    "ghcal": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "calendar": "npm run build && npm start view",
+    "add": "npm run build && npm start add"
+  },
+  "keywords": [
+    "github",
+    "calendar",
+    "microsoft",
+    "ical",
+    "sync"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^20.0.2",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "inquirer": "^8.2.6",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.10.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
